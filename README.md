@@ -6,13 +6,24 @@ I like the craft side of software: clean architecture on the backend, and interf
 
 ### 🛠️ Stack
 
-**Languages:** TypeScript · JavaScript · HTML · CSS · SQL
+**Languages:** Python · TypeScript · JavaScript · HTML · CSS · SQL
 **Backend:** Node.js · Fastify · PostgreSQL · Drizzle ORM · Redis · Zod
 **Frontend:** React · Vite · TanStack Query · CSS animation and art · Web Audio · Canvas
 **Tooling:** Docker Compose · Caddy · GitHub Actions · Vitest · Testing Library · ESLint · Prettier
-**AI:** LLM integration with the Anthropic SDK (Claude)
+**AI:** prompt engineering, LLM evals, structured outputs, code review of AI-generated code, Anthropic SDK (Claude)
 
-### 🚀 Featured work
+### 🧠 AI training portfolio
+
+Four focused projects, each with a `devnotes/` folder explaining **what** was built and **why**:
+
+| Project | Stack | What it shows |
+| --- | --- | --- |
+| [code-review-casebook](https://github.com/VitorMaxtech/code-review-casebook) | Python · JavaScript | Six side-by-side reviews of AI-written code: rubric, scores, preference and runnable evidence (one review in Portuguese) |
+| [prompt-lab](https://github.com/VitorMaxtech/prompt-lab) | Python · Anthropic SDK | Prompt engineering: three prompt versions, structured outputs and a 22-case eval set in Brazilian Portuguese |
+| [pizzaria-api](https://github.com/VitorMaxtech/pizzaria-api) | Python (stdlib) · SQLite | Multi-tenant SaaS API: tenant isolation, money in cents, order state machine |
+| [farmacia-estoque](https://github.com/VitorMaxtech/farmacia-estoque) | TypeScript | Pharmacy stock by lot and expiry (FEFO), append-only ledger, prescription rules |
+
+### 🚀 More work
 
 **Huddler** (private): real-time async team check-ins with AI-generated summaries. It's a TypeScript monorepo with a Fastify API, React frontend, PostgreSQL job queue (`SKIP LOCKED`), Redis rate limiting and pub/sub, shared Zod schemas, integration tests and a Docker + Caddy deploy pipeline.
 
